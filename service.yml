@@ -1,0 +1,15 @@
+kind: Service
+apiVersion: v1
+metadata:
+  name: web_server
+
+spec:
+  selector:
+    app: web
+
+  ports:
+   - port: 80
+     targetPort: 80
+  type: LoadBalancer
+    
+    
