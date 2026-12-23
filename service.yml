@@ -4,10 +4,9 @@ metadata:
   name: web_server
 
 spec:
-  ports:
-  -  port: 80
-     targetPort: 80
-
-  selector:
+  selecror:
     app: web
-  type: LoadBalancer
+  ports:
+   -  port: 80
+      pargetPort: 80
+  type: LoadBalancer    
