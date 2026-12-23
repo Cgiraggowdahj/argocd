@@ -1,10 +1,10 @@
 kind: Deployment
 apiVersion: apps/v1
 metadata:
-  name: deployment-web
+  name: deployment_web
 
 spec:
-  replicas: 5
+  replicas: 2
   selector:
     matchLabels:
       app: web
@@ -16,7 +16,7 @@ spec:
 
     spec:
       containers:
-       -  name: web
+       -  name: c00
           image: httpd
           ports:
            -  containerPort: 80
