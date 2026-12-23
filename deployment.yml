@@ -1,7 +1,7 @@
 kind: Deployment
 apiVersion: apps/v1
 metadata:
-  name: deployment_web
+  name: deploymentweb
 
 spec:
   replicas: 2
